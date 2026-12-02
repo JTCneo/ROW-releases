@@ -1,6 +1,6 @@
 # ROW releases
 
-Downloads for **ROW**, a Windows PC support tool used by NeoGenomics IT. This repository holds only the release
+Downloads for **ROW**, a Windows PC support tool used by Neo IT. This repository holds only the release
 files (installer, app and update manifest). There is no source code here.
 
 - **Install:** download `ROW-Setup.exe` from the [latest release](../../releases/latest).
